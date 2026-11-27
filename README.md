@@ -1,5 +1,7 @@
 # Premium 3D Collectible Icon
 
+Browse both Codex skills in the [3D Icon Skills collection](https://github.com/annieppss/3d-icon-skills).
+
 Create cute, premium 3D collectible icons with polished PVC, resin, and acrylic materials.
 
 ![Premium 3D collectible icon set](assets/pvc-3d-collectible-icon-set.png)
